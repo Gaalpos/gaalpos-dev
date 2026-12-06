@@ -111,7 +111,12 @@
     .projects { list-style: none; padding: 0; margin: 8px 0 0; }
     .project { border-radius: 12px; margin: 0 -12px; }
     .project:hover { background: var(--hover); }
-    .project .card { position: relative; display: flex; gap: 18px; padding: 16px 12px; }
+    .project .card { position: relative; display: flex; gap: 18px; padding: 16px 12px; height: 100%; }
+    @media (min-width: 1100px) {
+      main { max-width: 1040px; }
+      .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 24px; margin: 8px -12px 0; }
+      .project { margin: 0; }
+    }
     .stretch::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
     .stretch:focus-visible { outline: none; }
     .stretch:focus-visible::after { outline: 2px solid var(--text); outline-offset: 2px; }
@@ -232,9 +237,9 @@
         </li>
         <li class="project">
           <div class="card">
-            <img src="icons/journal.png" alt="" width="64" height="64">
+            <img src="icons/journal.svg" alt="" width="64" height="64">
             <div class="body">
-              <h4><a class="stretch" href="https://github.com/Gaalpos/Journal/releases">Journal <span class="arrow">→</span></a> <span class="badge"><svg aria-hidden="true"><use href="#spark"/></svg>Modified with Claude</span></h4>
+              <h4><a class="stretch" href="https://github.com/Gaalpos/Journal">Journal <span class="arrow">→</span></a> <span class="badge"><svg aria-hidden="true"><use href="#spark"/></svg>Modified with Claude</span></h4>
               <div class="meta">Android · Fork of <a class="inline" href="https://github.com/DenserMeerkat/June">June</a></div>
               <p>A private, offline-first multimedia journal with photos, voice notes, places and moods. My own version of June, adapted to how I write.</p>
               <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Material 3</span><a class="gh" href="https://github.com/Gaalpos/Journal"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#gh"/></svg>GitHub</a></div>

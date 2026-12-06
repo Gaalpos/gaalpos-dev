@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">
+  <defs>
+    <linearGradient id="bg" x1="-2.75" y1="-1.75" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0.02" stop-color="#94B9FF"/>
+      <stop offset="0.99" stop-color="#4385FF"/>
+    </linearGradient>
+    <clipPath id="c"><rect x="18" y="18" width="72" height="72" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="108" height="108" fill="url(#bg)"/>
+    <g transform="translate(0 -1) translate(54 55) scale(0.8) translate(-54 -55)" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M54,36 C46,30 35,30 26,33 V70 C35,67 46,67 54,73 C62,67 73,67 82,70 V33 C73,30 62,30 54,36 Z M54,36 V73"/>
+      <path d="M26,77 C35,74 46,74 54,80 C62,74 73,74 82,77"/>
+    </g>
+  </g>
+</svg>
