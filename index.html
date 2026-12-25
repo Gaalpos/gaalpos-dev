@@ -111,14 +111,6 @@
     .projects { list-style: none; padding: 0; margin: 8px 0 0; }
     .project { border-radius: 12px; margin: 0 -12px; }
     .project:hover { background: var(--hover); }
-    .project.wip:hover { background: none; }
-    .status {
-      display: inline-flex; align-items: center; gap: 6px;
-      font-size: 12px; font-weight: 500; line-height: 1;
-      padding: 5px 9px; border-radius: 999px;
-      background: var(--chip); color: var(--muted); white-space: nowrap;
-    }
-    .status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #e0a43a; }
     .project .card { position: relative; display: flex; gap: 18px; padding: 16px 12px; height: 100%; }
     @media (min-width: 1100px) {
       main { max-width: 1040px; }
@@ -262,17 +254,6 @@
               <div class="meta">Android · Fork of <a class="inline" href="https://github.com/DenserMeerkat/June">June</a></div>
               <p>A private, offline-first multimedia journal with photos, voice notes, places and moods. My own version of June, adapted to how I write.</p>
               <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Material 3</span><a class="gh" href="https://github.com/Gaalpos/Journal"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#gh"/></svg>GitHub</a></div>
-            </div>
-          </div>
-        </li>
-        <li class="project wip">
-          <div class="card">
-            <img src="icons/avisa.svg" alt="" width="64" height="64">
-            <div class="body">
-              <h4>Avisa <span class="status">In development</span> <span class="badge"><svg aria-hidden="true"><use href="#spark"/></svg>Made with Claude</span></h4>
-              <div class="meta">Android · Web</div>
-              <p>Alerts from the shops you follow, on your phone. Scan a shop's QR code and get its notices, news and offers as notifications, like a ferry canceling sailings for bad weather. Shops post alerts from the app or a web portal.</p>
-              <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Cloudflare Workers</span><span class="tag">Firebase</span></div>
             </div>
           </div>
         </li>
