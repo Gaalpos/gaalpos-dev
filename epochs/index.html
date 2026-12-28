@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Epochs · A 3D survival RPG</title>
+  <meta name="description" content="Epochs is a gritty 3D survival RPG in development. Craft and build at home, then walk through the old gate to fight.">
+  <meta name="theme-color" content="#14110c">
+  <meta property="og:title" content="Epochs">
+  <meta property="og:description" content="A gritty 3D survival RPG across the ages. In development.">
+  <meta property="og:image" content="https://gaalpos.dev/epochs/img/house_night.jpg">
+  <link rel="icon" type="image/svg+xml" href="../icons/epochs.svg">
+  <link rel="canonical" href="https://gaalpos.dev/epochs/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #14110c; --text: #efe7d8; --soft: #b8ae9a; --line: #342d21; --amber: #e0a050; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.7 "JetBrains Mono", ui-monospace, Menlo, monospace; }
+    a { color: var(--amber); }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header { min-height: min(78vh, 720px); display: flex; flex-direction: column; background: linear-gradient(rgba(20,17,12,.35), rgba(20,17,12,.25) 45%, var(--bg)), url(img/house_night.jpg) center / cover; }
+    header .wrap { width: 100%; }
+    .back { display: inline-block; padding: 18px 0; color: var(--text); text-decoration: none; }
+    .back:hover { color: var(--amber); }
+    .hero { margin-top: auto; padding-bottom: 28px; }
+    h1 { margin: 0; font-size: clamp(48px, 11vw, 104px); line-height: 1; font-weight: 800; color: var(--amber); }
+    .hero p { max-width: 38em; margin: 16px 0 0; font-size: 18px; }
+    .status { color: var(--soft); font-size: 14px !important; }
+    h2 { margin: 56px 0 16px; font-size: 24px; }
+    .two { display: grid; gap: 32px; }
+    .two h3 { margin: 0 0 6px; color: var(--amber); font-size: 18px; }
+    .two p { margin: 0; color: var(--soft); }
+    .shots { display: grid; gap: 20px; }
+    figure { margin: 0; }
+    img { display: block; width: 100%; height: auto; border-radius: 8px; }
+    figcaption { margin-top: 8px; color: var(--soft); font-size: 14px; }
+    ul { margin: 0; padding-left: 20px; color: var(--soft); }
+    li { margin: 6px 0; }
+    li b { color: var(--text); }
+    footer { margin-top: 64px; padding: 20px 0 32px; border-top: 1px solid var(--line); color: var(--soft); font-size: 14px; }
+    @media (min-width: 760px) { .two, .shots { grid-template-columns: 1fr 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap"><a class="back" href="/">← Gaalpos</a></div>
+    <div class="wrap hero">
+      <h1>EPOCHS</h1>
+      <p>You wake up in a forest with nothing. Smoke rises in the distance. Somebody lives there.</p>
+      <p class="status">A 3D survival RPG · In development, not released yet</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <h2>Two worlds</h2>
+    <div class="two">
+      <div><h3>Home</h3><p>Harvest, hunt, craft, farm and build. Trade with villages and take on missions. Hunger, the night and your wounds decide how it goes.</p></div>
+      <div><h3>Beyond the old gate</h3><p>A fallen kingdom where you only fight: swarms, castles, catacombs and bosses. What you carry out makes your home stronger.</p></div>
+    </div>
+    <h2>Across the ages</h2>
+    <div class="shots">
+      <figure><img src="img/biome_snow.jpg" width="1280" height="720" loading="lazy" alt="A lone hunter among snowy pines"><figcaption>Prehistoric Age: from the forest to the frozen north</figcaption></figure>
+      <figure><img src="img/bronze_town.jpg" width="1280" height="720" loading="lazy" alt="A town square with a campfire at dusk"><figcaption>Bronze Age: the walled town of Kharu</figcaption></figure>
+      <figure><img src="img/beasts_start.jpg" width="1280" height="720" loading="lazy" alt="A glowing stone gate in a forest of giant trees"><figcaption>Age of Beasts: humans never ruled here</figcaption></figure>
+      <figure><img src="img/city_gate.jpg" width="1280" height="720" loading="lazy" alt="Stone towers at a medieval city gate"><figcaption>Medieval Age: the gate of Harrowgate</figcaption></figure>
+      <figure><img src="img/storm_call.jpg" width="1280" height="720" loading="lazy" alt="Lightning strikes a creature at night"><figcaption>Spells are aimed by hand. Nothing attacks by itself</figcaption></figure>
+      <figure><img src="img/iron_duke.jpg" width="1280" height="720" loading="lazy" alt="An armoured boss glowing in a dark hall"><figcaption>The Iron Duke, below the Black Keep</figcaption></figure>
+    </div>
+    <h2>What is in it</h2>
+    <ul>
+      <li><b>No classes:</b> 30 skills and spells, and 10 jobs you level by doing them</li>
+      <li><b>Active combat:</b> chains, rolls, blocks and timed parries</li>
+      <li><b>A choice of eras:</b> the end of prehistory opens two roads</li>
+      <li><b>A home of your own:</b> walls, roofs, furniture, crops and cooking</li>
+      <li><b>Mounts and carts:</b> a donkey cart, a great elk and a wild horse</li>
+    </ul>
+  </main>
+  <footer class="wrap">Made with Godot and <a href="https://claude.com/claude-code">Claude Code</a> by <a href="/">Gaalpos</a></footer>
+</body>
+</html>
