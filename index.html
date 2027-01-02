@@ -117,6 +117,11 @@
       .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 24px; margin: 8px -12px 0; }
       .project { margin: 0; }
     }
+    @media (min-width: 1500px) {
+      body { max-width: 1600px; }
+      main { max-width: none; }
+      .projects { grid-template-columns: repeat(3, 1fr); }
+    }
     .stretch::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
     .stretch:focus-visible { outline: none; }
     .stretch:focus-visible::after { outline: 2px solid var(--text); outline-offset: 2px; }
